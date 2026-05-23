@@ -283,7 +283,6 @@ def find_upscayl() -> tuple[Path, Path] | None:
 
     common_bins = [
         Path('/Applications/Upscayl.app/Contents/Resources/bin/upscayl-bin'),
-        Path.home() / 'Applications/Upscayl.app/Contents/Resources/bin/upscayl-bin',
     ]
     for bin_path in common_bins:
         model_path = bin_path.parent.parent / 'models'
