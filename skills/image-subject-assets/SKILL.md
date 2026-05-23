@@ -1,6 +1,6 @@
 ---
 name: image-subject-assets
-description: Use when given a single ordinary image and asked to extract the main subject, clean it to a transparent PNG, or adapt it into Apple platform assets such as Mac menu bar icons, app icons, Spotlight/Settings icons, App Store screenshots, iMessage icons, watchOS icons, tvOS icons, or in-app brand marks.
+description: Image processing and design asset generation. Use when given a single ordinary image and asked to extract the main subject, clean it to a transparent PNG, or adapt it into Apple platform assets such as Mac menu bar icons, app icons, Spotlight/Settings icons, App Store screenshots, iMessage icons, watchOS icons, tvOS icons, or in-app brand marks.
 ---
 
 # Image Subject Assets
@@ -141,7 +141,7 @@ For complete slot tables and natural-language routing, see
   - Apple Watch App Store screenshot/product page image → `watch-store-screenshots`
   - Vision Pro App Store screenshot/product page image → `visionos-store-screenshot`
 - Default to `--provider auto`: try the local `rembg` model first, then fall back to the older OpenCV GrabCut extractor if the model is unavailable, errors, or returns an obviously bad alpha mask.
-- Default local model is `isnet-general-use`, which is a practical quality-first local choice under the user's 1GB model-size budget. First run may download the model cache under `~/.u2net`; later runs reuse it.
+- Default local model is `isnet-general-use`, which is a practical quality-first local choice under the user's 1GB model-size budget. First run may download a local model cache; later runs reuse it.
 - If disk space is extremely tight, `--rembg-model u2netp` uses a much smaller model but should be treated as lower quality.
 - Use `--provider grabcut` only for fully offline/no-model runs or when comparing the old method.
 - Use `--provider rembg` when the user explicitly wants the local model path to fail loudly instead of falling back.
