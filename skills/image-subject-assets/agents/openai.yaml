@@ -1,4 +1,4 @@
 interface:
   display_name: "Image Subject Assets"
-  short_description: "提取图片主体，并适配 Apple 图标、菜单栏、商店截图等资源"
-  default_prompt: "使用 $image-subject-assets 从一张普通图片里提取主体，并按自然语言目标输出透明 PNG 或 Apple 平台资源。"
+  short_description: "Extract image subjects and generate Apple icons, menu bar icons, and store assets."
+  default_prompt: "Use $image-subject-assets to extract a subject from an ordinary image and output a transparent PNG or Apple platform assets from a natural-language target."

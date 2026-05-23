@@ -55,7 +55,7 @@ Preset: `mac-app-iconset`
 ## macOS Menu Bar / Status Item
 
 Use when the user says: Mac menu bar icon, status item icon, status bar icon,
-MenuBarExtra icon, 菜单栏图标, 状态栏图标.
+or MenuBarExtra icon.
 
 Preset: `mac-menu-bar-icon`
 
@@ -74,7 +74,8 @@ Notes:
 ## App Store Screenshots / Store Main Images
 
 These are screenshots/product-page images, not app icons. Use when the user says
-Mac App Store 主图, App Store 截图, product page image, store screenshot.
+Mac App Store product page image, App Store screenshot, product page image, or
+store screenshot.
 
 Preset: `mac-app-store-screenshots`
 
@@ -184,7 +185,7 @@ toolbars, sidebars, and custom branding inside an app.
 
 | Natural language | Preset | Pixel outputs | Default visual rule |
 | --- | --- | --- | --- |
-| App 内 logo, settings page logo, header brand mark | `mac-brand-mark-square` | `44x44`, `88x88`, `132x132` | visible width about 80%; transparent allowed |
+| In-app logo, settings page logo, header brand mark | `mac-brand-mark-square` | `44x44`, `88x88`, `132x132` | visible width about 80%; transparent allowed |
 | Toolbar icon / sidebar icon | `apple-toolbar-symbol` | `16x16`, `32x32`, `48x48` | monochrome/template-friendly |
 
 ## Output QA Required For Every Preset

@@ -15,15 +15,17 @@ When the user describes an Apple product target in natural language, choose the 
 
 Trigger this skill for requests like:
 
-- “把这张图的主体抠出来”
-- “给我一个透明 PNG”
-- “提取这张图的人像并调清晰一点”
-- “适配 iPhone 所有机型”
-- “适配 Mac App Menu Bar Icon”
-- “做成 Mac 菜单栏图标”
-- “生成 iPhone Spotlight / Settings 图标”
-- “做一套 Apple Watch / tvOS / iMessage 图标”
-- “生成 Mac App Store 主图”
+- “Extract the subject from this image.”
+- “Create a transparent PNG.”
+- “Cut out the person in this image and improve clarity.”
+- “Adapt this image for all iPhone asset buckets.”
+- “Create a Mac App menu bar icon.”
+- “Generate iPhone Spotlight and Settings icons.”
+- “Create Apple Watch, tvOS, or iMessage icon assets.”
+- “Generate Mac App Store product-page image canvases.”
+
+Chinese-language user requests are supported; map them by meaning to the same
+English preset intents instead of relying on literal keyword matching.
 
 ## Quick Start
 
@@ -125,7 +127,7 @@ For complete slot tables and natural-language routing, see
 - If the user does not mention a target platform, return only the generic transparent PNG.
 - If the user asks for an Apple target in plain language, map the request to a preset before running the script:
   - menu bar/status item/MenuBarExtra → `mac-menu-bar-icon`
-  - 首页/设置页/logo/brand mark → `mac-brand-mark-square`
+  - home page/settings page/logo/brand mark → `mac-brand-mark-square`
   - toolbar/sidebar/template symbol → `apple-toolbar-symbol`
   - iOS/iPad/Mac app icon source → `apple-app-icon-source`
   - macOS `.appiconset`/Dock/Finder/Mac Spotlight explicit sizes → `mac-app-iconset`
@@ -134,7 +136,7 @@ For complete slot tables and natural-language routing, see
   - tvOS app icon → `tvos-app-icon-source`
   - visionOS app icon → `visionos-app-icon-source`
   - iMessage/sticker icon → `imessage-iconset`
-  - Mac App Store 主图/screenshot → `mac-app-store-screenshots`
+  - Mac App Store product page image/screenshot → `mac-app-store-screenshots`
   - iPhone App Store screenshot/product page image → `iphone-store-screenshots`
   - iPad App Store screenshot/product page image → `ipad-store-screenshots`
   - Apple TV App Store screenshot/product page image → `apple-tv-store-screenshots`
