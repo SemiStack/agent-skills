@@ -1,0 +1,4 @@
+interface:
+  display_name: "HDHive 115 Transfer"
+  short_description: "Transfer authorized HDHive resources into 115."
+  default_prompt: "Use $hive115-transfer to search and transfer an authorized HDHive movie or TV resource into my configured 115 folders."
